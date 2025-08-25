@@ -1,0 +1,95 @@
+{
+  "name": "vscode-api-engineer",
+  "displayName": "API Engineer",
+  "description": "A simple, beautiful API testing tool inside VS Code.",
+  "version": "0.0.1",
+  "publisher": "Mahmud Qudrati",
+  "license": "MIT",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Testing",
+    "Other"
+  ],
+  "keywords": [
+    "api",
+    "http",
+    "rest",
+    "postman",
+    "thunder-client",
+    "webview"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "apiTester",
+          "title": "API Engineer",
+          "icon": "media/api-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "apiTester": [
+        {
+          "id": "apiTester.view",
+          "name": "API Engineer",
+          "icon": "media/api-icon.svg",
+          "type": "webview"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "apiTester.open",
+        "title": "API Engineer: Open",
+        "category": "API Engineer"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "pnpm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -w -p ./",
+    "lint": "echo 'No linter configured'",
+    "package": "vsce package --no-dependencies",
+    "publish": "vsce publish --no-dependencies",
+    "ovsx:publish": "ovsx publish"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0",
+    "vsce": "^2.15.0",
+    "ovsx": "^0.9.2"
+  },
+  "dependencies": {},
+  "files": [
+    "out/**",
+    "media/**",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "vsce": {
+    "dependencies": false
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mahmudulhaquequdrati/api-engineer"
+  },
+  "homepage": "https://github.com/mahmudulhaquequdrati/api-engineer",
+  "bugs": {
+    "url": "https://github.com/mahmudulhaquequdrati/api-engineer/issues"
+  },
+  "galleryBanner": {
+    "color": "#0B5FFF",
+    "theme": "dark"
+  }
+}

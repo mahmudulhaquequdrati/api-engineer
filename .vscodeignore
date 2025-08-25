@@ -1,0 +1,10 @@
+# Exclude dev and build artifacts from the extension package
+.vscode/**
+node_modules/**
+!node_modules/undici/**
+**/*.map
+src/**
+.git/**
+.github/**
+.vscode-test/**
+.DS_Store
